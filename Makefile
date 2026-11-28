@@ -1,10 +1,10 @@
 test: import-cldr
-	python -X utf8 ${PYTHON_TEST_FLAGS} -m pytest ${PYTEST_FLAGS}
+	python3 -X utf8 ${PYTHON_TEST_FLAGS} -m pytest ${PYTEST_FLAGS}
 
 clean: clean-cldr clean-pyc
 
 import-cldr:
-	python scripts/download_import_cldr.py
+	python3 scripts/download_import_cldr.py
 
 clean-cldr:
 	rm -f babel/locale-data/*.dat
